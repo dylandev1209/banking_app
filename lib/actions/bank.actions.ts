@@ -196,7 +196,7 @@ export const createTransfer = async () => {
     amount: "10.00",
     ach_class: "ppd" as ACHClass,
     user: {
-      legal_name: "Anne Charleston",
+      legal_name: "John Doe",
     },
   };
   try {

@@ -10,11 +10,6 @@ Many components were built using ShadCN's vast library
 
 The site is fully adjustable for screen sizes ranging from mobile to desktop.
 
-I followed a tutorial created by JavaScriptMastery to become more proficient with TypeScript and NextJs, learn more key principles and best practices in order to expand my portfolio.
-
-The Horizon Banking App has been deployed on Vercel can be viewed here:
-
-https://banking-lf1rw5po8-willfranklands-projects.vercel.app/sign-in
 
 ## Tech Stack
 
